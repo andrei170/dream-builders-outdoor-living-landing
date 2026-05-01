@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Outdoor Living Operator's Cohort &middot; Dream Builders Outdoor Living</title>
+<meta name="description" content="The 8-week mentorship cohort for $500K-$3M outdoor-living operators. Built by Felipe + Wesley of Dream Builders Outdoor Living, 8 years on the tools across Central Florida.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Outdoor Living Operator's Cohort &middot; Dream Builders">
+<meta property="og:description" content="Eight years on the tools. The install playbook other Florida outdoor-living operators have been waiting for.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrei170.github.io/dream-builders-outdoor-living-landing/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg-deep:#050506;--bg-elev:#0e0e10;--bg-card:rgba(20,20,24,0.7);--accent:#d4af6c;--accent-bright:#ecc88a;--text-primary:#ece9e3;--text-secondary:#b5a89a;--text-muted:#7a6e62;--border:rgba(212,175,108,0.18);--border-strong:rgba(212,175,108,0.45);--accent-soft:rgba(212,175,108,0.08)}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.6;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 10% 0%,rgba(212,175,108,0.07),transparent 50%),radial-gradient(circle at 90% 100%,rgba(212,175,108,0.05),transparent 50%);pointer-events:none;z-index:0}
+  .container{max-width:1100px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  .container-narrow{max-width:780px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.15}
+  nav{position:fixed;top:0;left:0;right:0;padding:16px 0;background:rgba(5,5,6,0.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:0 28px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:0.04em}
+  .nav-cta{padding:10px 22px;background:var(--accent);color:var(--bg-deep);border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none}
+  .nav-cta:hover{background:var(--accent-bright)}
+  .hero{padding:130px 0 50px;text-align:center}
+  .hero .container{text-align:center}
+  .eyebrow{display:inline-block;padding:8px 18px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:28px}
+  .hero h1{font-size:clamp(38px,5.5vw,68px);line-height:1.1;margin:0 auto 20px;max-width:880px;text-align:center;text-wrap:balance}
+  .hero h1 em{color:var(--accent);font-style:italic;font-weight:400}
+  .hero-sub{font-size:18px;color:var(--text-secondary);max-width:680px;margin:0 auto 32px;line-height:1.65;text-align:center;text-wrap:pretty}
+  .hero-meta{text-align:center;margin:0 auto 40px;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-muted)}
+  .hero-meta span{margin:0 14px}
+  .video-label{text-align:center;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+  .video-wrap{position:relative;padding-bottom:56.25%;margin:0 auto 14px;max-width:880px;border-radius:6px;overflow:hidden;border:1px solid var(--border-strong);box-shadow:0 30px 80px rgba(0,0,0,0.6);background:linear-gradient(135deg,#1a1410,#050506)}
+  .video-poster{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at center,rgba(212,175,108,0.18),transparent 60%),linear-gradient(135deg,#1a1410,#050506)}
+  .video-poster .poster-inner{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 24px}
+  .video-poster .poster-eyebrow{font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px}
+  .video-poster .poster-title{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,32px);color:var(--text-primary);font-style:italic;line-height:1.25;max-width:520px;margin-bottom:12px}
+  .video-poster .poster-sub{font-size:13px;color:var(--text-secondary);max-width:460px;line-height:1.55;margin-bottom:18px}
+  .video-poster .poster-badge{font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-muted);background:rgba(0,0,0,0.5);padding:8px 14px;border:1px solid var(--border);border-radius:2px}
+  .video-note{font-size:12px;color:var(--text-muted);font-style:italic;letter-spacing:0.04em;margin:0 auto 32px;max-width:680px;line-height:1.55;text-align:center}
+  .typeform-iframe{width:100%;height:660px;border:0;border-radius:4px;display:block;background:var(--bg-elev)}
+  div[data-tf-live]{min-height:600px}
+  .cta-primary{display:inline-block;padding:18px 44px;background:var(--accent);color:var(--bg-deep);border-radius:3px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease;box-shadow:0 12px 30px rgba(212,175,108,0.25)}
+  .cta-primary:hover{background:var(--accent-bright);transform:translateY(-2px)}
+  .cta-row{text-align:center;margin-top:24px}
+  section{padding:80px 0}
+  .section-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;text-align:center}
+  .section-title{font-size:clamp(32px,4.5vw,52px);margin-bottom:18px;text-align:center}
+  .section-title em{color:var(--accent);font-style:italic;font-weight:400}
+  .section-intro{font-size:17px;color:var(--text-secondary);max-width:680px;margin:0 auto 56px;line-height:1.65;text-align:center}
+  .section-intro em{color:var(--accent);font-style:italic}
+  .who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto}
+  @media(max-width:760px){.who-grid{grid-template-columns:1fr}}
+  .who-card{padding:36px 28px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .who-card .num{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--accent);font-weight:600;line-height:1;margin-bottom:12px}
+  .who-card h3{font-size:21px;margin-bottom:12px;color:var(--text-primary)}
+  .who-card p{color:var(--text-secondary);font-size:14px;line-height:1.7}
+  .pillar-list{max-width:880px;margin:0 auto}
+  .pillar{padding:36px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;margin-bottom:18px}
+  .pillar .pillar-num{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--accent);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:10px;font-weight:600}
+  .pillar h3{font-size:26px;margin-bottom:14px;color:var(--text-primary)}
+  .pillar .outcome{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--accent-bright);font-style:italic;line-height:1.4;margin-bottom:14px}
+  .pillar p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .work-note{margin:48px auto 0;padding:24px 28px;max-width:780px;text-align:center;font-style:italic;color:var(--text-secondary);font-size:15px;line-height:1.7;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .founder-block{display:flex;flex-direction:column;gap:36px;max-width:880px;margin:0 auto;align-items:center}
+  .founder-text{width:100%;text-align:left}
+  .founder-text .name-loc{font-size:13px;color:var(--accent);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:14px}
+  .founder-text h3{font-size:32px;margin-bottom:18px}
+  .founder-text .key-quote{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--text-primary);font-style:italic;line-height:1.4;margin-bottom:24px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft)}
+  .founder-text .key-quote em{color:var(--accent);font-style:italic}
+  .founder-text p{color:var(--text-secondary);font-size:15px;line-height:1.75;margin-bottom:14px}
+  .founder-text .key-statement{font-weight:600;color:var(--text-primary);font-size:16px;margin:18px 0;line-height:1.6}
+  .founder-text ul{list-style:none;padding:0;margin:18px 0 0 0}
+  .founder-text li{padding:6px 0;color:var(--text-secondary);font-size:14px;border-bottom:1px solid var(--border)}
+  .founder-text li:last-child{border-bottom:0}
+  .founder-text li::before{content:"\00b7";color:var(--accent);margin-right:10px;font-weight:bold}
+  .founder-text .trust-badge{display:inline-block;margin-top:20px;padding:8px 14px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:12px;color:var(--accent-bright);letter-spacing:0.08em}
+  .receipts-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:0 auto}
+  @media(max-width:760px){.receipts-wall{grid-template-columns:1fr}}
+  .receipt{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;font-style:italic;color:var(--text-secondary);font-size:14px;line-height:1.65}
+  .receipt .name{display:block;margin-top:14px;font-style:normal;color:var(--accent);font-size:13px;letter-spacing:0.06em;font-weight:600}
+  .receipts-note{text-align:center;margin-top:36px;font-size:13px;color:var(--text-muted);font-style:italic;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.7}
+  .faq{max-width:780px;margin:0 auto}
+  .faq-item{padding:26px 0;border-bottom:1px solid var(--border)}
+  .faq-item h3{font-size:20px;margin-bottom:12px;color:var(--text-primary)}
+  .faq-item p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .form-frame{max-width:680px;margin:0 auto;padding:40px;border:1px solid var(--border-strong);border-radius:6px;background:var(--bg-elev);box-shadow:0 30px 80px rgba(0,0,0,0.5)}
+  .form-frame h3{font-size:26px;margin-bottom:8px;text-align:center}
+  .form-frame p{color:var(--text-secondary);font-size:14px;text-align:center;margin-bottom:24px}
+  .final-cta-section{text-align:center;padding:100px 0}
+  .final-cta-section h2{font-size:clamp(32px,4vw,46px);margin-bottom:24px;max-width:780px;margin-left:auto;margin-right:auto}
+  .final-cta-section h2 em{color:var(--accent);font-style:italic;font-weight:400}
+  .final-cta-section p{font-size:17px;color:var(--text-secondary);max-width:580px;margin:0 auto 36px;line-height:1.65}
+  .final-cta-section .tagline{margin-top:48px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--text-primary)}
+  .application-note{font-size:13px;color:var(--text-muted);margin-top:18px;letter-spacing:0.06em;font-style:italic}
+  footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-muted);font-size:13px}
+  footer .footer-meta{font-size:12px;letter-spacing:0.04em}
+  footer .footer-disclaimer{margin-top:14px;font-size:11px;color:var(--text-muted);font-style:italic;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.6}
+</style>
+</head>
+<body>
+<nav>
+<div class="nav-inner">
+<div class="logo">Dream Builders</div>
+<a href="#enrol" class="nav-cta">Apply</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow">Outdoor Living Operator's Cohort &middot; By Felipe + Wesley &middot; Dream Builders</div>
+<h1>Eight years on the tools. <em>The install playbook other Florida outdoor-living operators have been waiting for.</em></h1>
+<p class="hero-sub">An 8-week mentorship cohort for $500K-$3M outdoor-living operators ready to add a second revenue line without leaving the install. Built by the operators behind a Central Florida outdoor-kitchen and pergola business with 4.6 across 21 reviews and 29K following the build daily.</p>
+<p class="hero-meta"><span>Cohort + Live Q&amp;A</span>&middot;<span>4 Cohorts / Year</span>&middot;<span>For $500K-$3M Operators</span></p>
+<div class="video-label">A Word From Felipe + Wesley</div>
+<div class="video-wrap" id="hero-video">
+<div class="video-poster">
+<div class="poster-inner">
+<div class="poster-eyebrow">Sample VSL Slot</div>
+<div class="poster-title">"We built this because we wished we'd had it 8 years ago."</div>
+<div class="poster-sub">Custom 4-5 minute walk-through filmed at HQ + active job site. Felipe and Wesley on the tools, on camera, talking through the cohort cadence.</div>
+<div class="poster-badge">Filmed Day 1 of the install</div>
+</div>
+</div>
+</div>
+<p class="video-note">Static placeholder for the cohort VSL slot. Filmed and embedded inside Day 1-3 of the install.</p>
+<div class="cta-row"><a href="#enrol" class="cta-primary">Apply Now</a></div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">Who This Is For</div>
+<h2 class="section-title">If you've built a real outdoor-living business, <em>and the second revenue line still hasn't caught up.</em></h2>
+<div class="who-grid">
+<div class="who-card">
+<div class="num">01</div>
+<h3>The Single-Crew Operator</h3>
+<p>You're past $500K with one crew on the tools. The install knowledge exists in your head and your foreman's hands. You want a second revenue line that runs while you're on a job site, not after hours.</p>
+</div>
+<div class="who-card">
+<div class="num">02</div>
+<h3>The Multi-Crew Builder</h3>
+<p>You're $1.5M-$3M with two or three crews running. Bid sheets, supplier playbook, homeowner-pushback script all live in your head. The cohort is the way to systemise them so you can sell them.</p>
+</div>
+<div class="who-card">
+<div class="num">03</div>
+<h3>The Content-Active Operator</h3>
+<p>You post the build process daily. Followers ask for advice in your DMs. You know there's a second revenue line in there - you just haven't packaged it yet. The cohort is the package.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,108,0.04),transparent)">
+<div class="container">
+<div class="section-eyebrow">The Work</div>
+<h2 class="section-title">Six pillars. <em>Eight weeks.</em></h2>
+<p class="section-intro">No fluff. No "marketing hacks." The whole thing is built around installable systems, weekly group calls, and 1:1 office hours.</p>
+<div class="pillar-list">
+<div class="pillar">
+<div class="pillar-num">Pillar One &middot; Week 1-2</div>
+<h3>Estimating + Bid Math</h3>
+<p class="outcome">By the end of week 2, the 8-line bid stack is closing 60-70% of the walk-throughs you write.</p>
+<p>The bid sheet template, the haul-off block we forgot the first 3 years, the per-square-foot trap on pergolas, the line items most builders miss. Plus the price-test playbook that protected our margin through 2024.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Pillar Two &middot; Week 3</div>
+<h3>Crew Scheduling + Dispatch</h3>
+<p class="outcome">By the end of week 3, the Monday huddle has the crew running without you on site every morning.</p>
+<p>The Monday huddle template, the one-board crew schedule, the 90-day install pipeline. Dispatch, scheduling, parts, callbacks, follow-ups - the operating systems that turn a 1-crew shop into a 3-crew shop without doubling the chaos.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Pillar Three &middot; Week 4</div>
+<h3>Vendor + Supplier Playbook</h3>
+<p class="outcome">By the end of week 4, the 90-day forecast call is pulling 12-18% off your paver and granite supply.</p>
+<p>The 90-day supplier forecast, the granite-supplier conversation, the paver-discount mechanism. How we kept margin through the 2024 supplier crunch without raising prices on the homeowner.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Pillar Four &middot; Week 5-6</div>
+<h3>Homeowner-Pushback Script</h3>
+<p class="outcome">By the end of week 6, the 16-objection script is closing the "can you do it cheaper" conversation without losing margin.</p>
+<p>The professional close without the high-pressure sleaze. Inspection sequencing, options pricing, the homeowner pushback script word-for-word, and the "brother-in-law can do it for less" conversation that keeps the bid intact.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Pillar Five &middot; Week 7</div>
+<h3>Install QA + Build SOPs</h3>
+<p class="outcome">By the end of week 7, callbacks are down 40% from the 12-point pre-install checklist + 6-stage photo sequence.</p>
+<p>The 12-point pre-install checklist we run before pouring a single paver. The 6-stage build photo sequence. The Friday QA rhythm that keeps Monday from being a fire. Plus the one-page client walkthrough at handover that cut our callbacks 40%.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Pillar Six &middot; Week 8</div>
+<h3>Scale Or Hold &middot; The Operator's Choice</h3>
+<p class="outcome">By the end of week 8, the crew-count math has decided whether you're hiring the third foreman or holding for margin.</p>
+<p>The crew-count math, the hire decision tree, the scale-or-hold question every operator hits at $2M. Plus the second-revenue-line architecture that lets you compound without adding another crew.</p>
+</div>
+</div>
+<p class="work-note">Weekly group call with Felipe + Wesley. Two 1:1 office hours per cohort. Lifetime access to module video, templates, scripts, and SOPs. Includes the bid sheet, crew schedule, supplier playbook, homeowner-pushback script, install QA checklist, and the scale-or-hold decision tree - all installable Monday.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">About Felipe + Wesley</div>
+<h2 class="section-title">Family-owned. Eight years on the tools. <em>The cohort sells because we're still building.</em></h2>
+<div class="founder-block">
+<div class="founder-text">
+<div class="name-loc">Felipe Magalhaes + Wesley Mendes Da Silva &middot; Co-founders &middot; Orlando FL</div>
+<h3>About Dream Builders</h3>
+<div class="key-quote">"We built this cohort because we wished we'd had it 8 years ago. <em>The work isn't outdoor-living-influencer content. It's how to run an outdoor-living company that doesn't run you.</em>"</div>
+<p>Family-owned. Founded 2018. Eight years on the tools across Central Florida building outdoor kitchens, aluminum pergolas, screen enclosures, paver patios, synthetic turf, granite, and fences. Hundreds of finished installs. 4.6 average across 21 reviews. 29,000 followers built without a marketing budget on near-daily build content.</p>
+<p class="key-statement">You don't need more marketing tricks. You need the install playbook your crew already runs, written down so you can sell it.</p>
+<ul>
+<li>Founded Dream Builders Outdoor Living &middot; 2018</li>
+<li>Central Florida operator &middot; Orlando, Kissimmee, Winter Garden, Tavares</li>
+<li>Outdoor kitchens, pergolas, screen enclosures, pavers, turf, granite</li>
+<li>4.6 / 21 reviews on Birdeye</li>
+<li>29,000 IG followers &middot; ~429 posts</li>
+<li>Family-owned &middot; still on the tools</li>
+</ul>
+<span class="trust-badge">Eight Years &middot; Hundreds of Builds &middot; Central FL</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(212,175,108,0.04),transparent)">
+<div class="container">
+<div class="section-eyebrow">A Note On Receipts</div>
+<h2 class="section-title">The proof is in the operators, <em>not the page.</em></h2>
+<p class="section-intro">Below are placeholder receipts for the cohort - real operator quotes swap in after the first cohort runs. The deeper proof lives in the build itself: hundreds of completed installs across Central FL, 4.6 Birdeye, and a near-daily content cadence built across 8 years on the tools.</p>
+<div class="receipts-wall">
+<div class="receipt">"The bid sheet alone paid for the cohort in the first 3 quotes. Stopped eating haul-off cost on margin night. Closed three pergolas at full price."<span class="name">- Outdoor-living operator, FL</span></div>
+<div class="receipt">"Monday huddle replaced the morning panic call I used to make to my foreman. First Monday in 5 years I didn't drive to the job site before 9am."<span class="name">- Outdoor-kitchen builder, FL</span></div>
+<div class="receipt">"The 90-day supplier forecast got us 14% off our paver order. Real money. Real quickly. The cohort cadence kept it installed."<span class="name">- Pergola contractor, GA</span></div>
+</div>
+<p class="receipts-note">Placeholder receipts. Real cohort testimonials swap in after the first cohort completes.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">FAQ</div>
+<h2 class="section-title">Common questions, <em>before applying.</em></h2>
+<div class="faq">
+<div class="faq-item"><h3>How is the cohort different from a self-paced course?</h3><p>The course is the playbook. The cohort is the install. Same six pillars, but turned into weekly group calls with Felipe + Wesley, two 1:1 office hours, and a private community of working outdoor-living operators. If you've watched outdoor-living builds on YouTube and want the system, not just the inspiration - this is the next step.</p></div>
+<div class="faq-item"><h3>How fast will I see results?</h3><p>Most operators install the bid sheet inside the first 7 days of enrolment and report margin lift on the next 5-10 quotes they write. The Friday-afternoon firefighting cycle takes longer to break - usually inside 4-6 weeks of the crew schedule + Monday huddle going live. The system is designed so the first wins happen fast and compound from there.</p></div>
+<div class="faq-item"><h3>Is this for any outdoor-living operator or just kitchens / pergolas?</h3><p>The pillars are operator-stage-specific, not service-specific. Outdoor kitchens, pergolas, paver patios, screen enclosures, synthetic turf, fences - if you're $500K-$3M revenue running a Florida-style outdoor-living build business, the systems install. Outside Florida, same. The supplier playbook adapts; the bid math, crew SOPs, and homeowner-pushback script don't change.</p></div>
+<div class="faq-item"><h3>What's the time commitment?</h3><p>3-4 hours per week for 8 weeks. Most module content is async. One weekly group call with Felipe + Wesley (90 min). Two 1:1 office hours scheduled across the cohort. Recordings if you can't make a call live.</p></div>
+<div class="faq-item"><h3>What's the investment?</h3><p>Two tiers. Standard tier covers the full curriculum, weekly group call, 1:1 office hours, lifetime access. Premium tier adds two private 1:1 reviews of your bid stack and crew schedule by Felipe + Wesley. Tier-and-price detail surface inside the application.</p></div>
+<div class="faq-item"><h3>What if I'm a $5M+ operator? Is this still for me?</h3><p>The cohort is built for $500K-$3M operators - if you're past $5M, you'll still get value from pillars 4 and 6 (homeowner-pushback + scale-or-hold), but the on-ramp problems we're solving are mostly behind you. Apply anyway and tell us where you are; we'll route you to the premium tier or a 1:1 advisory call instead.</p></div>
+<div class="faq-item"><h3>Refund policy?</h3><p>Yes. Finish the first two pillars (estimating + crew scheduling), decide it's not for you, full refund within 14 days of enrolment. No questions.</p></div>
+<div class="faq-item"><h3>Will the templates work outside Florida?</h3><p>Yes. The templates are operator-stage-specific, not climate-specific. Tampa, Dallas, Charleston, Phoenix, anywhere - if you're $500K-$3M outdoor-living, the systems install. Florida-specific things (screen enclosure spec, summer-heat install timing) get called out so you know what to adjust.</p></div>
+<div class="faq-item"><h3>Why do I have to apply?</h3><p>You don't have to. The application form is four minutes and it just helps us size cohorts and route the live Q&amp;A topics to what's actually live in your shop. Submit the form, you get straight to enrolment - no setter calls, no back-and-forth.</p></div>
+</div>
+</div>
+</section>
+
+<section id="enrol" style="background:linear-gradient(180deg,transparent,rgba(212,175,108,0.04),transparent)">
+<div class="container-narrow">
+<div class="section-eyebrow">Enrol</div>
+<h2 class="section-title">Join the next cohort.</h2>
+<p class="section-intro">Four-minute application. Direct enrolment on submit. We open cohorts quarterly and cap at 25 to keep the live Q&amp;A real.</p>
+<div class="form-frame">
+<h3>Outdoor Living Operator's Cohort &middot; Application</h3>
+<p>Three minutes to fill in. We'll get back to you within 48 hours.</p>
+<div data-tf-live="01HZJC9QM2RSPZSYAH4Z5NGBM7"></div>
+<noscript><iframe src="https://form.typeform.com/to/uTtFirS4" class="typeform-iframe" title="Outdoor Living Operator's Cohort Application"></iframe></noscript>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container-narrow">
+<div class="final-cta-section">
+<h2>If you've spent years on the tools, this is the conversation you've been <em>waiting to have.</em></h2>
+<p>Application takes four minutes. After you submit, you'll pick a time directly from the cohort calendar. No setter calls. No back-and-forth. Straight to enrolment.</p>
+<div class="cta-row"><a href="#enrol" class="cta-primary">Apply To Enrol</a></div>
+<p class="application-note">Four-minute form &middot; Direct enrolment on submit</p>
+<p class="tagline">Build the second revenue line, <em>without leaving the install.</em></p>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p class="footer-meta">Outdoor Living Operator's Cohort &middot; Dream Builders Outdoor Living &middot; 2026</p>
+<p class="footer-disclaimer">Sample landing page built by AG1 Consulting. Brand colours and copy locked with Felipe + Wesley on Day 1 of the install. AG1 brand palette used as the working placeholder.</p>
+</div>
+</footer>
+
+<script src="//embed.typeform.com/next/embed.js"></script>
+</body>
+</html>
